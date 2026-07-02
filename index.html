@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>WebAR Demo</title>
+
+    <script
+      type="module"
+      src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"
+    ></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <link href="style.css" rel="stylesheet"/>
+  </head>
+
+  <body>
+    <div class="models">
+        <model-viewer
+          src="pizza.glb"
+          camera-controls
+          touch-action="pan-y"
+          shadow-intensity="1"
+          auto-rotate
+          ar
+          ar-modes="scene-viewer webxr quick-look"
+          environment-image="neutral"
+          exposure="1"
+        >
+        </model-viewer>
+        <div id="qrcode">
+
+        </div>
+        <model-viewer
+          src="keema.glb"
+          camera-controls
+          touch-action="pan-y"
+          shadow-intensity="1"
+          auto-rotate
+          ar
+          ar-modes="scene-viewer webxr quick-look"
+          environment-image="neutral"
+          exposure="1"
+        >
+        </model-viewer>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

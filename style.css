@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  background: black;
+  font-family: Arial;
+}
+
+model-viewer {
+  height: 100vh;
+  width: 50%;
+  --poster-color: transparent;
+}
+
+.button {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 15px 30px;
+
+  background: #25d366;
+
+  color: white;
+
+  text-decoration: none;
+
+  border-radius: 50px;
+
+  font-size: 20px;
+}
+
+.models{
+  display: flex;
+  height: 100vh;
+}
+
+#qrcode{
+
+border-radius:10px;
+
+box-shadow:0 0 15px rgba(0,0,0,.3);
+margin-top: 35vh;
+
+}
